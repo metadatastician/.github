@@ -9,7 +9,7 @@ Shared work. This organisation holds what has more than one author or more than 
 
 Single-author scholarship (the type family, languages, databases, standards) lives at
 [hyperpolymath](https://github.com/hyperpolymath); the game studio at
-[Invisible Door Studios](https://github.com/invisible-door-studios).
+[Invisible Door Studios] (https://github.com/catachresis-colloquium).
 
 This organisation runs on the GitHub Education Team benefit, which is for courses, clubs and
 non-profit research — so nothing commercial lives here.
